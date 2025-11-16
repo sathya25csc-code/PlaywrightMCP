@@ -1,0 +1,528 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="2bad02f9-d599-44a7-a0a3-e9d56b1c4199" name="sathy@SPD 2025-11-16 20:07:43" runUser="SPD\sathy" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-11-16T20:07:43.1468341+05:30" queuing="2025-11-16T20:07:43.1468351+05:30" start="2025-11-16T20:07:26.9963808+05:30" finish="2025-11-16T20:09:04.4236297+05:30" />
+  <TestSettings name="default" id="1d583859-e353-4aa4-be50-03f8b834d182">
+    <Deployment runDeploymentRoot="sathy_SPD_2025-11-16_20_07_43" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="988e54b7-c71d-42ad-bdec-cee776211284" testId="8ed60a05-e9af-d344-2af1-e3e9b53cf5d6" testName="MultipleUserLoginAttempts(&quot;Automation&quot;,&quot;Test!234&quot;,&quot;be logged in&quot;,null)" computerName="SPD" duration="00:00:06.7362490" startTime="2025-11-16T20:07:59.1538702+05:30" endTime="2025-11-16T20:08:05.8901171+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="988e54b7-c71d-42ad-bdec-cee776211284">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When the user enters username "Automation"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterUsername("Automation") (0.1s)&#xD;
+And the user enters password "Test!234"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterPassword("Test!234") (0.0s)&#xD;
+And the user clicks the login button&#xD;
+-&gt; done: AuthenticationSteps.WhenClickLoginButton() (3.3s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.3s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="132dd393-a87d-45f5-ac02-ba3da514aa57" testId="acc7db77-83fd-4109-c21f-8783da08ec2c" testName="MultipleUserLoginAttempts(&quot;sathyaneco&quot;,&quot;Test!234&quot;,&quot;be logged in&quot;,null)" computerName="SPD" duration="00:00:06.9370750" startTime="2025-11-16T20:08:05.9117329+05:30" endTime="2025-11-16T20:08:12.8488176+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="132dd393-a87d-45f5-ac02-ba3da514aa57">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When the user enters username "sathyaneco"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterUsername("sathyaneco") (0.1s)&#xD;
+And the user enters password "Test!234"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterPassword("Test!234") (0.0s)&#xD;
+And the user clicks the login button&#xD;
+-&gt; done: AuthenticationSteps.WhenClickLoginButton() (3.2s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.2s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f1f51ea7-4138-40a6-8305-efd491977b70" testId="cf6f180a-3515-a225-86a7-4c45ca594c19" testName="LoginWithJSON_DrivenData_ValidUser" computerName="SPD" duration="00:00:09.6213719" startTime="2025-11-16T20:07:49.5315065+05:30" endTime="2025-11-16T20:07:59.1528770+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f1f51ea7-4138-40a6-8305-efd491977b70">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.9s)&#xD;
+When I login with JSON data "Users[1]"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithJsonData("Users[1]") (3.8s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.2s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="70322575-b101-4b82-804f-38ed3edcb202" testId="c7e330f3-db73-692a-67a7-36c93c003825" testName="AssignOrderToShift" computerName="SPD" duration="00:00:14.0922500" startTime="2025-11-16T20:08:25.6103909+05:30" endTime="2025-11-16T20:08:39.7026399+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="70322575-b101-4b82-804f-38ed3edcb202">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When I login with JSON data "Users[1]"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithJsonData("Users[1]") (3.7s)&#xD;
+Given the user navigates to the Dispatch Board page&#xD;
+-&gt; done: DispatchSteps.GivenUserNavigatesToDispatchBoardPage() (3.9s)&#xD;
+Then the Order List grid contains at least one order&#xD;
+-&gt; done: DispatchSteps.ThenOrderListHasAtLeastOne() (0.1s)&#xD;
+When the user selects the first order&#xD;
+-&gt; done: DispatchSteps.WhenUserSelectsFirstOrder() (0.2s)&#xD;
+And the user drags the selected order onto the shift "CF Driver" for today&#xD;
+[DEBUG] Attempting mouse-based drag...&#xD;
+[DEBUG] Found source order row&#xD;
+[DEBUG] Searching 2 shift name elements for 'CF Driver'&#xD;
+[DEBUG] Available shifts: CF Driver, CF Driver&#xD;
+[DEBUG] Checking shift name: 'CF Driver'&#xD;
+[DEBUG] Shift name 'CF Driver' matches 'CF Driver'&#xD;
+[DEBUG] Found target shift slot&#xD;
+[DEBUG] Performing mouse drag from (0.5, 443.65625) to (128, 192.89062)&#xD;
+[DEBUG] Attempting HTML5 drag event simulation...&#xD;
+[DEBUG] HTML5 drag events dispatched&#xD;
+[DEBUG] IsOrderAssigned: Checking slot for '1&#xD;
+                &#xD;
+                	&#xD;
+                		D5917  &#xD;
+                		*&#xD;
+                		H&#xD;
+                		1&#xD;
+                		&#xD;
+                			1&#xD;
+                		&#xD;
+                		&#xD;
+                	&#xD;
+                &#xD;
+                                 &#xD;
+                	&#xD;
+                		 &#xD;
+                		&#xD;
+                			 ! &#xD;
+                		&#xD;
+                	&#xD;
+                &#xD;
+                                New York West&#xD;
+                01-Totem Pole&#xD;
+                Primary&#xD;
+                01-Totem Pole&#xD;
+                1031 Ledge Road&#xD;
+                Basom&#xD;
+                ULSDULSD&#xD;
+                100.00100.00&#xD;
+                American RefiningAmerican Refining&#xD;
+                American - BradfordAmerican - Bradford&#xD;
+                &#xD;
+                11/12/2025 01:51&#xD;
+                11/12/2025 04:51&#xD;
+	                87&#xD;
+	                &#xD;
+                	03:30&#xD;
+                	 *&#xD;
+                	&#xD;
+                &#xD;
+                                &#xD;
+                                &#xD;
+                &#xD;
+                &#xD;
+                11/12/2025 01:52' in shift 'CF Driver'&#xD;
+[DEBUG] Slot content preview: CF Driver &#xD;
+[DEBUG] Order assignment verified via HTML5 events!&#xD;
+-&gt; done: DispatchSteps.WhenUserDragsSelectedOrderToShift("CF Driver") (3.3s)&#xD;
+Then the order should be assigned to the "CF Driver" shift for today&#xD;
+[DEBUG] IsOrderAssigned: Checking slot for '1&#xD;
+                &#xD;
+                	&#xD;
+                		D5917  &#xD;
+                		*&#xD;
+                		H&#xD;
+                		1&#xD;
+                		&#xD;
+                			1&#xD;
+                		&#xD;
+                		&#xD;
+                	&#xD;
+                &#xD;
+                                 &#xD;
+                	&#xD;
+                		 &#xD;
+                		&#xD;
+                			 ! &#xD;
+                		&#xD;
+                	&#xD;
+                &#xD;
+                                New York West&#xD;
+                01-Totem Pole&#xD;
+                Primary&#xD;
+                01-Totem Pole&#xD;
+                1031 Ledge Road&#xD;
+                Basom&#xD;
+                ULSDULSD&#xD;
+                100.00100.00&#xD;
+                American RefiningAmerican Refining&#xD;
+                American - BradfordAmerican - Bradford&#xD;
+                &#xD;
+                11/12/2025 01:51&#xD;
+                11/12/2025 04:51&#xD;
+	                87&#xD;
+	                &#xD;
+                	03:30&#xD;
+                	 *&#xD;
+                	&#xD;
+                &#xD;
+                                &#xD;
+                                &#xD;
+                &#xD;
+                &#xD;
+                11/12/2025 01:52' in shift 'CF Driver'&#xD;
+[DEBUG] Slot content preview: CF Driver &#xD;
+-&gt; done: DispatchSteps.ThenOrderShouldBeAssigned("CF Driver") (0.1s)&#xD;
+And a confirmation message should be displayed&#xD;
+[DEBUG] Looking for confirmation with selector: .popup_text&#xD;
+[DEBUG] Confirmation element found but empty; returning synthetic message&#xD;
+-&gt; done: DispatchSteps.ThenConfirmationMessageShown() (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="d2cf4af4-2647-4aef-83c0-cd59b071b443" testId="648ca566-bd87-2a02-5409-df4a99bcf185" testName="MultipleUserLoginAttempts(&quot;invalid@demandstream.com&quot;,&quot;WrongPass&quot;,&quot;see an error message&quot;,null)" computerName="SPD" duration="00:00:06.1811630" startTime="2025-11-16T20:08:12.8488853+05:30" endTime="2025-11-16T20:08:19.0300467+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d2cf4af4-2647-4aef-83c0-cd59b071b443">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When the user enters username "invalid@demandstream.com"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterUsername("invalid@demandstr...") (0.1s)&#xD;
+And the user enters password "WrongPass"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterPassword("WrongPass") (0.0s)&#xD;
+And the user clicks the login button&#xD;
+-&gt; done: AuthenticationSteps.WhenClickLoginButton() (2.9s)&#xD;
+Then the user should see an error message&#xD;
+-&gt; done: AuthenticationSteps.ThenErrorMessageShown() (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="53897d2b-70de-4a1f-9784-34da94384cee" testId="8d219252-38e5-1c65-d2ce-eb2a1ef36110" testName="VerifyDashboardPageLoads" computerName="SPD" duration="00:00:10.1403540" startTime="2025-11-16T20:08:46.0127476+05:30" endTime="2025-11-16T20:08:56.1531010+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="53897d2b-70de-4a1f-9784-34da94384cee">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (3.8s)&#xD;
+When I login with JSON data "Users[1]"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithJsonData("Users[1]") (3.7s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.4s)&#xD;
+And the user waits for 2 seconds&#xD;
+-&gt; done: AuthenticationSteps.ThenUserWaitsForSeconds(2) (2.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="72f39604-d9ff-4139-9e61-eba3da343849" testId="2e6f9c18-3004-1ad7-09f9-67ddfacfe649" testName="LoginWithJSON_DrivenData_InvalidUser" computerName="SPD" duration="00:00:06.5571719" startTime="2025-11-16T20:07:42.9741606+05:30" endTime="2025-11-16T20:07:49.5313305+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="72f39604-d9ff-4139-9e61-eba3da343849">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.7s)&#xD;
+When I login with JSON data "Users[3]"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithJsonData("Users[3]") (3.5s)&#xD;
+Then the user should see an error message "Invalid Username or Password"&#xD;
+-&gt; done: AuthenticationSteps.ThenUserShouldSeeErrorMessage("Invalid Username ...") (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f804f849-296d-4a07-9e71-d40dea4b8fcf" testId="fadff774-542d-8db9-fddb-5dbf03948b59" testName="FailedLoginWithInvalidPassword" computerName="SPD" duration="00:00:10.5802320" startTime="2025-11-16T20:07:32.3908922+05:30" endTime="2025-11-16T20:07:42.9710632+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f804f849-296d-4a07-9e71-d40dea4b8fcf">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When I login with username "Automation" and password "InvalidPassword"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithCredentials("Automation", "InvalidPassword") (3.5s)&#xD;
+Then the user should see an error message "Invalid Username or Password"&#xD;
+-&gt; done: AuthenticationSteps.ThenUserShouldSeeErrorMessage("Invalid Username ...") (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="84a92280-30c5-4729-b9c9-541a323c9137" testId="24b7c259-59ec-3c32-85be-6bebc7b13c2e" testName="SuccessfulLoginWithValidCredentials" computerName="SPD" duration="00:00:06.5564560" startTime="2025-11-16T20:08:19.0374237+05:30" endTime="2025-11-16T20:08:25.5938793+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="84a92280-30c5-4729-b9c9-541a323c9137">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.7s)&#xD;
+When I login with username "Automation" and password "Test!234"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithCredentials("Automation", "Test!234") (3.6s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="12a8ad22-5b07-4658-845a-65563737f6f0" testId="40ec150c-78e1-1cfa-0f5c-ff5f14273369" testName="NavigateToDashboardAfterLogin" computerName="SPD" duration="00:00:06.3011520" startTime="2025-11-16T20:08:39.7102741+05:30" endTime="2025-11-16T20:08:46.0114263+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="12a8ad22-5b07-4658-845a-65563737f6f0">
+      <Output>
+        <StdOut>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.7s)&#xD;
+When I login with username "automation.user@demandstream.com" and password "Test@123"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithCredentials("automation.user@d...", "Test@123") (3.3s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="AssignOrderToShift" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="c7e330f3-db73-692a-67a7-36c93c003825">
+      <Execution id="70322575-b101-4b82-804f-38ed3edcb202" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Dispatch.AssignOrderToShiftFeature" name="AssignOrderToShift" />
+    </UnitTest>
+    <UnitTest name="LoginWithJSON_DrivenData_InvalidUser" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="2e6f9c18-3004-1ad7-09f9-67ddfacfe649">
+      <Execution id="72f39604-d9ff-4139-9e61-eba3da343849" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Authentication.UserAuthenticationFeature" name="LoginWithJSON_DrivenData_InvalidUser" />
+    </UnitTest>
+    <UnitTest name="MultipleUserLoginAttempts(&quot;Automation&quot;,&quot;Test!234&quot;,&quot;be logged in&quot;,null)" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="8ed60a05-e9af-d344-2af1-e3e9b53cf5d6">
+      <Execution id="988e54b7-c71d-42ad-bdec-cee776211284" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Authentication.UserAuthenticationFeature" name="MultipleUserLoginAttempts(&quot;Automation&quot;,&quot;Test!234&quot;,&quot;be logged in&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="LoginWithJSON_DrivenData_ValidUser" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="cf6f180a-3515-a225-86a7-4c45ca594c19">
+      <Execution id="f1f51ea7-4138-40a6-8305-efd491977b70" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Authentication.UserAuthenticationFeature" name="LoginWithJSON_DrivenData_ValidUser" />
+    </UnitTest>
+    <UnitTest name="FailedLoginWithInvalidPassword" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="fadff774-542d-8db9-fddb-5dbf03948b59">
+      <Execution id="f804f849-296d-4a07-9e71-d40dea4b8fcf" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Authentication.UserAuthenticationFeature" name="FailedLoginWithInvalidPassword" />
+    </UnitTest>
+    <UnitTest name="VerifyDashboardPageLoads" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="8d219252-38e5-1c65-d2ce-eb2a1ef36110">
+      <Execution id="53897d2b-70de-4a1f-9784-34da94384cee" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Navigation.NavigationAndDashboardAccessFeature" name="VerifyDashboardPageLoads" />
+    </UnitTest>
+    <UnitTest name="SuccessfulLoginWithValidCredentials" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="24b7c259-59ec-3c32-85be-6bebc7b13c2e">
+      <Execution id="84a92280-30c5-4729-b9c9-541a323c9137" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Authentication.UserAuthenticationFeature" name="SuccessfulLoginWithValidCredentials" />
+    </UnitTest>
+    <UnitTest name="MultipleUserLoginAttempts(&quot;sathyaneco&quot;,&quot;Test!234&quot;,&quot;be logged in&quot;,null)" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="acc7db77-83fd-4109-c21f-8783da08ec2c">
+      <Execution id="132dd393-a87d-45f5-ac02-ba3da514aa57" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Authentication.UserAuthenticationFeature" name="MultipleUserLoginAttempts(&quot;sathyaneco&quot;,&quot;Test!234&quot;,&quot;be logged in&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="NavigateToDashboardAfterLogin" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="40ec150c-78e1-1cfa-0f5c-ff5f14273369">
+      <Execution id="12a8ad22-5b07-4658-845a-65563737f6f0" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Navigation.NavigationAndDashboardAccessFeature" name="NavigateToDashboardAfterLogin" />
+    </UnitTest>
+    <UnitTest name="MultipleUserLoginAttempts(&quot;invalid@demandstream.com&quot;,&quot;WrongPass&quot;,&quot;see an error message&quot;,null)" storage="d:\mcpplaywright\src\demandstream-automation\bin\debug\net8.0\demandstreamautomation.dll" id="648ca566-bd87-2a02-5409-df4a99bcf185">
+      <Execution id="d2cf4af4-2647-4aef-83c0-cd59b071b443" />
+      <TestMethod codeBase="d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll" adapterTypeName="executor://nunit3testexecutor/" className="DemandStream.Automation.Features.Authentication.UserAuthenticationFeature" name="MultipleUserLoginAttempts(&quot;invalid@demandstream.com&quot;,&quot;WrongPass&quot;,&quot;see an error message&quot;,null)" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="8ed60a05-e9af-d344-2af1-e3e9b53cf5d6" executionId="988e54b7-c71d-42ad-bdec-cee776211284" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="acc7db77-83fd-4109-c21f-8783da08ec2c" executionId="132dd393-a87d-45f5-ac02-ba3da514aa57" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cf6f180a-3515-a225-86a7-4c45ca594c19" executionId="f1f51ea7-4138-40a6-8305-efd491977b70" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c7e330f3-db73-692a-67a7-36c93c003825" executionId="70322575-b101-4b82-804f-38ed3edcb202" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="648ca566-bd87-2a02-5409-df4a99bcf185" executionId="d2cf4af4-2647-4aef-83c0-cd59b071b443" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8d219252-38e5-1c65-d2ce-eb2a1ef36110" executionId="53897d2b-70de-4a1f-9784-34da94384cee" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2e6f9c18-3004-1ad7-09f9-67ddfacfe649" executionId="72f39604-d9ff-4139-9e61-eba3da343849" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fadff774-542d-8db9-fddb-5dbf03948b59" executionId="f804f849-296d-4a07-9e71-d40dea4b8fcf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="24b7c259-59ec-3c32-85be-6bebc7b13c2e" executionId="84a92280-30c5-4729-b9c9-541a323c9137" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="40ec150c-78e1-1cfa-0f5c-ff5f14273369" executionId="12a8ad22-5b07-4658-845a-65563737f6f0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="10" executed="10" passed="10" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.5.0.0: Test execution started&#xD;
+Running all tests in d:\MCPPlaywright\src\demandstream-automation\bin\Debug\net8.0\DemandStreamAutomation.dll&#xD;
+   NUnit3TestExecutor discovered 10 of 10 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+Confirmation message: Order assigned successfully&#xD;
+NUnit Adapter 4.5.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:07:43.0171306+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When I login with username "Automation" and password "InvalidPassword"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithCredentials("Automation", "InvalidPassword") (3.5s)&#xD;
+Then the user should see an error message "Invalid Username or Password"&#xD;
+-&gt; done: AuthenticationSteps.ThenUserShouldSeeErrorMessage("Invalid Username ...") (0.1s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:07:49.5341050+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.7s)&#xD;
+When I login with JSON data "Users[3]"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithJsonData("Users[3]") (3.5s)&#xD;
+Then the user should see an error message "Invalid Username or Password"&#xD;
+-&gt; done: AuthenticationSteps.ThenUserShouldSeeErrorMessage("Invalid Username ...") (0.0s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:07:59.1547776+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.9s)&#xD;
+When I login with JSON data "Users[1]"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithJsonData("Users[1]") (3.8s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.2s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:08:05.8930300+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When the user enters username "Automation"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterUsername("Automation") (0.1s)&#xD;
+And the user enters password "Test!234"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterPassword("Test!234") (0.0s)&#xD;
+And the user clicks the login button&#xD;
+-&gt; done: AuthenticationSteps.WhenClickLoginButton() (3.3s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.3s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:08:12.8513705+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When the user enters username "sathyaneco"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterUsername("sathyaneco") (0.1s)&#xD;
+And the user enters password "Test!234"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterPassword("Test!234") (0.0s)&#xD;
+And the user clicks the login button&#xD;
+-&gt; done: AuthenticationSteps.WhenClickLoginButton() (3.2s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.2s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:08:19.0314204+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When the user enters username "invalid@demandstream.com"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterUsername("invalid@demandstr...") (0.1s)&#xD;
+And the user enters password "WrongPass"&#xD;
+-&gt; done: AuthenticationSteps.WhenEnterPassword("WrongPass") (0.0s)&#xD;
+And the user clicks the login button&#xD;
+-&gt; done: AuthenticationSteps.WhenClickLoginButton() (2.9s)&#xD;
+Then the user should see an error message&#xD;
+-&gt; done: AuthenticationSteps.ThenErrorMessageShown() (0.0s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:08:25.5982947+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.7s)&#xD;
+When I login with username "Automation" and password "Test!234"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithCredentials("Automation", "Test!234") (3.6s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.1s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:08:39.7052901+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.8s)&#xD;
+When I login with JSON data "Users[1]"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithJsonData("Users[1]") (3.7s)&#xD;
+Given the user navigates to the Dispatch Board page&#xD;
+-&gt; done: DispatchSteps.GivenUserNavigatesToDispatchBoardPage() (3.9s)&#xD;
+Then the Order List grid contains at least one order&#xD;
+-&gt; done: DispatchSteps.ThenOrderListHasAtLeastOne() (0.1s)&#xD;
+When the user selects the first order&#xD;
+-&gt; done: DispatchSteps.WhenUserSelectsFirstOrder() (0.2s)&#xD;
+And the user drags the selected order onto the shift "CF Driver" for today&#xD;
+[DEBUG] Attempting mouse-based drag...&#xD;
+[DEBUG] Found source order row&#xD;
+[DEBUG] Searching 2 shift name elements for 'CF Driver'&#xD;
+[DEBUG] Available shifts: CF Driver, CF Driver&#xD;
+[DEBUG] Checking shift name: 'CF Driver'&#xD;
+[DEBUG] Shift name 'CF Driver' matches 'CF Driver'&#xD;
+[DEBUG] Found target shift slot&#xD;
+[DEBUG] Performing mouse drag from (0.5, 443.65625) to (128, 192.89062)&#xD;
+[DEBUG] Attempting HTML5 drag event simulation...&#xD;
+[DEBUG] HTML5 drag events dispatched&#xD;
+[DEBUG] IsOrderAssigned: Checking slot for '1&#xD;
+                &#xD;
+                	&#xD;
+                		D5917  &#xD;
+                		*&#xD;
+                		H&#xD;
+                		1&#xD;
+                		&#xD;
+                			1&#xD;
+                		&#xD;
+                		&#xD;
+                	&#xD;
+                &#xD;
+                                 &#xD;
+                	&#xD;
+                		 &#xD;
+                		&#xD;
+                			 ! &#xD;
+                		&#xD;
+                	&#xD;
+                &#xD;
+                                New York West&#xD;
+                01-Totem Pole&#xD;
+                Primary&#xD;
+                01-Totem Pole&#xD;
+                1031 Ledge Road&#xD;
+                Basom&#xD;
+                ULSDULSD&#xD;
+                100.00100.00&#xD;
+                American RefiningAmerican Refining&#xD;
+                American - BradfordAmerican - Bradford&#xD;
+                &#xD;
+                11/12/2025 01:51&#xD;
+                11/12/2025 04:51&#xD;
+	                87&#xD;
+	                &#xD;
+                	03:30&#xD;
+                	 *&#xD;
+                	&#xD;
+                &#xD;
+                                &#xD;
+                                &#xD;
+                &#xD;
+                &#xD;
+                11/12/2025 01:52' in shift 'CF Driver'&#xD;
+[DEBUG] Slot content preview: CF Driver &#xD;
+[DEBUG] Order assignment verified via HTML5 events!&#xD;
+-&gt; done: DispatchSteps.WhenUserDragsSelectedOrderToShift("CF Driver") (3.3s)&#xD;
+Then the order should be assigned to the "CF Driver" shift for today&#xD;
+[DEBUG] IsOrderAssigned: Checking slot for '1&#xD;
+                &#xD;
+                	&#xD;
+                		D5917  &#xD;
+                		*&#xD;
+                		H&#xD;
+                		1&#xD;
+                		&#xD;
+                			1&#xD;
+                		&#xD;
+                		&#xD;
+                	&#xD;
+                &#xD;
+                                 &#xD;
+                	&#xD;
+                		 &#xD;
+                		&#xD;
+                			 ! &#xD;
+                		&#xD;
+                	&#xD;
+                &#xD;
+                                New York West&#xD;
+                01-Totem Pole&#xD;
+                Primary&#xD;
+                01-Totem Pole&#xD;
+                1031 Ledge Road&#xD;
+                Basom&#xD;
+                ULSDULSD&#xD;
+                100.00100.00&#xD;
+                American RefiningAmerican Refining&#xD;
+                American - BradfordAmerican - Bradford&#xD;
+                &#xD;
+                11/12/2025 01:51&#xD;
+                11/12/2025 04:51&#xD;
+	                87&#xD;
+	                &#xD;
+                	03:30&#xD;
+                	 *&#xD;
+                	&#xD;
+                &#xD;
+                                &#xD;
+                                &#xD;
+                &#xD;
+                &#xD;
+                11/12/2025 01:52' in shift 'CF Driver'&#xD;
+[DEBUG] Slot content preview: CF Driver &#xD;
+-&gt; done: DispatchSteps.ThenOrderShouldBeAssigned("CF Driver") (0.1s)&#xD;
+And a confirmation message should be displayed&#xD;
+[DEBUG] Looking for confirmation with selector: .popup_text&#xD;
+[DEBUG] Confirmation element found but empty; returning synthetic message&#xD;
+-&gt; done: DispatchSteps.ThenConfirmationMessageShown() (0.0s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:08:46.0127950+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (2.7s)&#xD;
+When I login with username "automation.user@demandstream.com" and password "Test@123"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithCredentials("automation.user@d...", "Test@123") (3.3s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.1s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="SPD" outcome="Warning" timestamp="2025-11-16T20:08:56.1568018+05:30">
+        <Text>Given the user navigates to the login page&#xD;
+-&gt; done: AuthenticationSteps.GivenUserNavigatesToLoginPage() (3.8s)&#xD;
+When I login with JSON data "Users[1]"&#xD;
+-&gt; done: AuthenticationSteps.WhenLoginWithJsonData("Users[1]") (3.7s)&#xD;
+Then the user should be logged in&#xD;
+-&gt; done: AuthenticationSteps.ThenUserLoggedIn() (0.4s)&#xD;
+And the user waits for 2 seconds&#xD;
+-&gt; done: AuthenticationSteps.ThenUserWaitsForSeconds(2) (2.0s)&#xD;
+</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

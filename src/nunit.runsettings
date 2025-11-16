@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <!--
+    NUnit configuration for parallel test execution.
+    Tests run with Reqnroll hooks will execute in parallel safely via IAsyncLifetime.
+  -->
+  <appSettings>
+    <!-- Number of test workers (threads). Set to 1 to disable parallelization. -->
+    <add key="NumberOfTestWorkers" value="auto" />
+    
+    <!-- Test timeout in milliseconds (30 seconds) -->
+    <add key="DefaultTimeout" value="30000" />
+  </appSettings>
+</configuration>

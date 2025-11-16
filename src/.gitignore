@@ -1,0 +1,42 @@
+bin/
+obj/
+TestResults/
+**/*.user
+**/*.vs
+**/*.suo
+.vs/
+npm-debug.log
+node_modules/
+*.db
+**/.playwright/
+.playwright/
+
+# .NET Build Results
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Test Results
+*.trx
+*.coverage
+*.coveragexml
+
+# IDE
+.vscode/
+.idea/
+
+# Playwright
+playwright/
+
+# Secrets (NEVER COMMIT)
+secrets.json
+*.secrets.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log

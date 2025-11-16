@@ -1,0 +1,48 @@
+{
+  "Users": [
+    {
+      "Id": "user0",
+      "Username": "Automation",
+      "Password": "Test!234",
+      "IsValid": true,
+      "ExpectedDashboardTitle": "DemandStream"
+    },
+    {
+      "Id": "user1",
+      "Username": "sathyaneco",
+      "Password": "Test!234",
+      "IsValid": true,
+      "ExpectedDashboardTitle": "DemandStream"
+    },
+    {
+      "Id": "user2",
+      "Username": "sathyaneco",
+      "Password": "Test!234",
+      "IsValid": true,
+      "ExpectedDashboardTitle": "DemandStream"
+    },
+    {
+      "Id": "invalid_user",
+      "Username": "invalid@demandstream.com",
+      "Password": "WrongPassword",
+      "IsValid": false,
+      "ExpectedError": "Invalid Username or Password"
+    }
+  ],
+  "FormData": [
+    {
+      "Id": "form1",
+      "FirstName": "John",
+      "LastName": "Doe",
+      "Email": "john.doe@example.com",
+      "Company": "Acme Corp"
+    },
+    {
+      "Id": "form2",
+      "FirstName": "Jane",
+      "LastName": "Smith",
+      "Email": "jane.smith@example.com",
+      "Company": "Tech Solutions"
+    }
+  ]
+}

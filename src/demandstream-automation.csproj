@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <!-- Ensure project produces a valid C# assembly name / root namespace (no hyphens) -->
+    <AssemblyName>DemandStreamAutomation</AssemblyName>
+    <RootNamespace>DemandStream.Automation</RootNamespace>
+    <!-- Disable SDK auto-generation of AssemblyInfo to avoid duplicate assembly attributes -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <!-- Avoid auto-emitting TargetFrameworkAttribute if another source or tool already adds it -->
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+  </PropertyGroup>
+
+  <!-- Exclude duplicate source tree (src/) to avoid conflicting duplicate types during compile -->
+  <ItemGroup>
+    <Compile Remove="src\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- NUnit & Test Runners -->
+    <PackageReference Include="NUnit" Version="4.1.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.5.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.9.0" />
+
+    <!-- Reqnroll (BDD Framework) -->
+    <PackageReference Include="Reqnroll" Version="2.0.0" />
+    <PackageReference Include="Reqnroll.NUnit" Version="2.0.0" />
+
+    <!-- Playwright -->
+    <PackageReference Include="Microsoft.Playwright" Version="1.42.0" />
+
+    <!-- ExtentReports for HTML reporting -->
+    <PackageReference Include="ExtentReports" Version="4.1.0" />
+
+    <!-- Configuration & Secrets -->
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="8.0.0" />
+
+    <!-- JSON handling -->
+    <PackageReference Include="System.Text.Json" Version="8.0.0" />
+  </ItemGroup>
+
+  <!-- Copy appsettings and testdata to output -->
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="testdata.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
