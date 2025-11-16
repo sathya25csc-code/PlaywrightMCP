@@ -1,0 +1,2 @@
+# PlaywrightMCP
+Playwright MCP 
